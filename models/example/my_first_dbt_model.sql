@@ -7,13 +7,13 @@
     Try changing "table" to "view" below
 */
 
-{{ config(materialized='table') }}
+{{ config(materialized='view') }}
 
 with source_data as (
 
-    select 1 as id
+    select 1 as id, 'dbt_course' as course_name
     union all
-    select null as id
+    select null as id, 'N/A' as course_name
 
 )
 
