@@ -14,4 +14,4 @@ renamed_casted AS(
     FROM src_budget
 )
 
-SELECT * FROM renamed_cast
+SELECT * FROM renamed_casted
