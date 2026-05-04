@@ -1,0 +1,17 @@
+version: 2
+
+models:
+  - name: stg_google_sheets__budget
+    config:
+      materialized: 'view'
+    columns:
+      - name: _row
+        description: "Contains the number of the row"
+      - name: product_id
+        description: "Contains the description of the budget"
+      - name: quantity
+        description: "Contains the quantity of the budget"
+      - name: month
+        description: "Month of the budget"
+      - name: date_load
+        description: "Date when rows were loaded"
